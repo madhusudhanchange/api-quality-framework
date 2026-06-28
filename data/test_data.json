@@ -1,0 +1,27 @@
+{
+  "users": {
+    "valid_user_id": 1,
+    "invalid_user_id": 9999,
+    "expected_total_count": 10
+  },
+  "posts": {
+    "valid_payload": {
+      "title": "Test Post",
+      "body": "This is a test post body",
+      "userId": 1
+    },
+    "empty_title_payload": {
+      "title": "",
+      "body": "Body without title",
+      "userId": 1
+    },
+    "missing_userid_payload": {
+      "title": "No User",
+      "body": "Post without userId"
+    },
+    "empty_payload": {}
+  },
+  "performance": {
+    "max_response_time_seconds": 3.0
+  }
+}
